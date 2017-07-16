@@ -1,2 +1,3 @@
 * what is the difference between `size_t` and `unsigned int`. For more info please read http://web.archive.org/web/20140828142605/http://www.codeproject.com/Articles/60082/About-size_t-and-ptrdiff_t
-* how to 
+* how to determine the no of bits being used for any data type (eg. unsigned int)
+* how to accomplish rotation of number without using loop? HINT ( Use to shift operations)
