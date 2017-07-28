@@ -3,3 +3,4 @@
 * how to accomplish rotation of number without using loop? HINT ( Use to shift operations)
 * Understand what cerr object is? How the operating system takes the flush value that is written in cerr? 
 https://www.programiz.com/cpp-programming/library-function/iostream/cerr
+* Because of the array type decay, entire arrays cannot be passed to or returned from functions by simply passing or returning their names. **Now, tell me any other alternative method which makes this possible?**
